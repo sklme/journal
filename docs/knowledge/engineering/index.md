@@ -43,6 +43,7 @@ description: 从开发环境与工程基础两条路线浏览工程知识
 
 ## 工程专题
 
+- [HMAC 请求签名：同一把密钥如何证明消息可信](./hmac-request-authentication.md)：从一个任务状态请求理解共享密钥、双方角色、防重放和 HTTPS 的边界。
 - [包版本与发布](/knowledge/topics/engineering-foundations/#package-releases)
 - [云身份、存储与 CDN](/knowledge/topics/engineering-foundations/#cloud-services)
 - [Node.js 原生交互与运行时安全](/knowledge/topics/engineering-foundations/#native-interop)

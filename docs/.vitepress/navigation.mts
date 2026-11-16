@@ -821,8 +821,14 @@ export const knowledgeTopics: KnowledgeTopic[] = [
       {
         "id": "cloud-services",
         "title": "云身份、存储与 CDN",
-        "description": "先理解临时凭证与角色，再阅读对象存储、回源路径和权限控制。",
+        "description": "先理解请求认证、临时凭证与角色，再阅读对象存储、回源路径和权限控制。",
         "articles": [
+          {
+            "text": "HMAC 请求签名原理",
+            "title": "HMAC 请求签名：同一把密钥如何证明消息可信",
+            "description": "从共享密钥理解客户端与服务端角色、请求认证、防重放，以及公私钥签名和 HTTPS 的边界。",
+            "link": "/knowledge/engineering/hmac-request-authentication"
+          },
           {
             "text": "AKSK、STS 与 CAM 角色",
             "title": "AKSK、STS 与 CAM 角色：三种临时凭证获取方式",

@@ -43,7 +43,7 @@ description: 查阅包版本与发布、Node.js、RPC 并发、云服务与文�
 
 ## 云身份、存储与 CDN {#cloud-services}
 
-先理解临时凭证与角色，再阅读对象存储、回源路径和权限控制。
+先从 HMAC 理解共享密钥与请求认证，再学习临时凭证、角色、对象存储和回源权限。
 
 <TopicArticles topic="engineering-foundations" section="cloud-services" />
 
