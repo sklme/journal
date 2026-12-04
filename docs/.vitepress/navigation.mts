@@ -535,6 +535,19 @@ export const knowledgeTopics: KnowledgeTopic[] = [
     "route": "本机从终端工作流开始，远程开发从 MacBook 配置路线开始；容器、虚拟机和 Codex 远程排障按实际需求查阅。",
     "sections": [
       {
+        "id": "macos-keyboard",
+        "title": "macOS 键盘设置",
+        "description": "按应用调整修饰键，验证快捷键的作用范围。",
+        "articles": [
+          {
+            "text": "微信屏蔽 Option",
+            "title": "只在 Mac 微信里屏蔽 Option，避免误触「按住说话」",
+            "description": "配置微信前台专用规则，验证左右 Option 的拦截效果并按需恢复。",
+            "link": "/knowledge/engineering/wechat-macos-disable-option"
+          }
+        ]
+      },
+      {
         "id": "photo-archiving",
         "title": "照片与个人数据归档",
         "description": "将大视频原片可靠归档到 NAS，保留照片时间线并分别验证文件、图库和云端结果。",

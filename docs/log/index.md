@@ -7,6 +7,10 @@ description: 按月份倒序整理知识库和指南中已经收录的内容
 
 这里是面向人和 AI 的内容总索引。每篇知识文章或指南只保留一条记录，按首次收录月份倒序排列；普通内容修改不会重复增加记录。
 
+## 2026-12
+
+- `2026-12-04` · 工程实践 · [只在 Mac 微信里屏蔽 Option，避免误触「按住说话」](/knowledge/engineering/wechat-macos-disable-option) — 用 Karabiner-Elements 拦截微信前台的左右 Option，附可直接粘贴的规则、验证方法和恢复入口。
+
 ## 2026-11
 
 - `2026-11-16` · 工程实践 · [HMAC 请求签名：同一把密钥如何证明消息可信](/knowledge/engineering/hmac-request-authentication) — 从共享密钥的疑问出发，逐步理解请求认证、双方角色、防重放，以及公私钥签名和 HTTPS 的边界。
