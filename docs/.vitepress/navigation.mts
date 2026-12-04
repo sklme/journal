@@ -480,6 +480,12 @@ export const knowledgeTopics: KnowledgeTopic[] = [
         "description": "围绕代码地图、意图、实现与证据，理解 AI 辅助研发和变更审查。",
         "articles": [
           {
+            "text": "Diff 工具调研与试用计划",
+            "title": "AI 时代的代码 Diff 与审查工具调研",
+            "description": "比较本地交互、分层导览与意图审查，明确能力边界和下一轮实测计划。",
+            "link": "/knowledge/ai-engineering/ai-era-code-diff-review-research"
+          },
+          {
             "text": "代码知识图谱与人类代码地图",
             "title": "AI 代码知识图谱的价值边界：从 Agent 加速层到人类代码地图",
             "description": "分析 AI 代码知识图谱的价值边界，并设计面向人的渐进式 ChangeGraph Review 系统",
