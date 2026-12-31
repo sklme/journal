@@ -28,16 +28,50 @@
 
 .mermaid-diagram {
   margin: 24px 0;
-  padding: 16px;
   overflow-x: auto;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  background: var(--vp-c-bg-soft);
 }
 
-.mermaid-diagram-svg svg {
+.mermaid-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-bottom: 6px;
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+}
+
+.mermaid-controls button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-weight: 500;
+}
+
+.mermaid-viewport {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.mermaid-diagram-svg > svg {
   display: block;
+  max-width: 100%;
+  height: auto;
   margin: 0 auto;
+}
+
+.dark .mermaid-diagram-svg [aria-roledescription="sankey"] .link {
+  mix-blend-mode: normal !important;
+}
+
+.mermaid-diagram-svg .flowchart .node > rect.basic.label-container {
+  rx: 14px;
+  ry: 14px;
+}
+
+.mermaid-diagram-svg .flowchart .node .text-inner-tspan[font-weight="normal"] {
+  font-weight: 600;
 }
 
 .mermaid-diagram pre {

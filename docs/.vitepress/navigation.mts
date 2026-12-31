@@ -884,6 +884,12 @@ export const knowledgeTopics: KnowledgeTopic[] = [
             "title": "在文档中使用 Mermaid 图表",
             "description": "使用 Mermaid 代码块绘制流程图、时序图和关系图，并理解主题切换与渲染边界",
             "link": "/knowledge/engineering/mermaid-diagrams-in-vitepress"
+          },
+          {
+            "text": "Mermaid 图表示例集",
+            "title": "Mermaid 图表示例集",
+            "description": "从时序图和流程图开始，按场景挑选可复制的 Markdown 示例，检查不同主题和屏幕下的图表效果",
+            "link": "/knowledge/engineering/mermaid-examples"
           }
         ]
       }

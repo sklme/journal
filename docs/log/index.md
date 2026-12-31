@@ -9,6 +9,8 @@ description: 按月份倒序整理知识库和指南中已经收录的内容
 
 ## 2026-12
 
+- `2026-12-30` · 工程实践 · [Mermaid 图表示例集](/knowledge/engineering/mermaid-examples) — 按场景查看时序、流程、系统建模和数据图，复制完整 Markdown，并对照清单检查主题和窄屏效果。
+
 - `2026-12-04` · AI 工程 · [AI 时代的代码 Diff 与审查工具调研](/knowledge/ai-engineering/ai-era-code-diff-review-research) — 比较社区方案的审查体验、能力边界与接入限制，保留下一轮实测计划。
 
 - `2026-12-04` · 工程实践 · [只在 Mac 微信里屏蔽 Option，避免误触「按住说话」](/knowledge/engineering/wechat-macos-disable-option) — 用 Karabiner-Elements 拦截微信前台的左右 Option，附可直接粘贴的规则、验证方法和恢复入口。

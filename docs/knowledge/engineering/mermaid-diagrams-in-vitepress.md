@@ -10,6 +10,8 @@ description: 使用 Mermaid 代码块绘制流程图、时序图和关系图，�
 
 # 在文档中使用 Mermaid 图表
 
+想直接找一张图来改？打开 [Mermaid 图表示例集](./mermaid-examples.md)，按场景挑选图表，展开图下的源码即可复制完整的 Markdown 代码块。
+
 ## 要解决的问题
 
 流程、交互顺序和数据关系用纯文字表达时，容易遗漏连接与先后关系。Mermaid 允许在 Markdown 中用文本描述图表，图表源码与正文一起维护和审查。
