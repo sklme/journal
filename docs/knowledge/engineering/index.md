@@ -43,7 +43,7 @@ description: 从开发环境与工程基础两条路线浏览工程知识
 
 ## 工程专题
 
-- [从 OAuth 到 Passkey，登录和授权分别验证了谁？](./oauth-pkce-webauthn-passkeys.md) 用查账场景串起授权码、PKCE、客户端身份与 WebAuthn 登录。
+- [OAuth 2.0、PKCE 与现代身份认证机制](./oauth-pkce-webauthn-passkeys.md)：通过授权码时序图和 PKCE 对照实验，区分用户认证、客户端身份与 API 权限。
 - [HMAC 请求签名：同一把密钥如何证明消息可信](./hmac-request-authentication.md)：从一个任务状态请求理解共享密钥、双方角色、防重放和 HTTPS 的边界。
 - [包版本与发布](/knowledge/topics/engineering-foundations/#package-releases)
 - [云身份、存储与 CDN](/knowledge/topics/engineering-foundations/#cloud-services)

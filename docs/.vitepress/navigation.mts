@@ -850,8 +850,8 @@ export const knowledgeTopics: KnowledgeTopic[] = [
           },
           {
             "text": "OAuth、PKCE 与 Passkey",
-            "title": "从 OAuth 到 Passkey，登录和授权分别验证了谁？",
-            "description": "从一次只读查账出发，追踪回调与换码，解释客户端冒充、动态验证码和通行密钥各自的验证边界。",
+            "title": "OAuth 2.0、PKCE 与现代身份认证机制",
+            "description": "详解授权码交换、PKCE 与客户端身份验证，比较 TOTP 和 Passkey，并追踪用户登录到 API 鉴权的完整流程。",
             "link": "/knowledge/engineering/oauth-pkce-webauthn-passkeys"
           },
           {

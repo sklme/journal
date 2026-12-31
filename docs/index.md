@@ -29,7 +29,7 @@ features:
 
 ## 最近更新
 
-- [从 OAuth 到 Passkey，登录和授权分别验证了谁？](/knowledge/engineering/oauth-pkce-webauthn-passkeys)
+- [OAuth 2.0、PKCE 与现代身份认证机制](/knowledge/engineering/oauth-pkce-webauthn-passkeys)
 - [ego(lite)：Agent 浏览器定位与 Codex、Chrome 的选型边界](/knowledge/ai-engineering/ego-lite-agent-browser)
 - [macOS 控制 Android 测试机：ADB、scrcpy 与 Mobile MCP 实践](/knowledge/ai-engineering/macos-android-testing-adb-scrcpy-mobile-mcp)
 - [Orca Agent 管理平台：社区场景与 Codex 用户的选型边界](/knowledge/ai-engineering/orca-agent-platform-use-cases)
