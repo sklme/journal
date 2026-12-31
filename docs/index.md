@@ -29,6 +29,7 @@ features:
 
 ## 最近更新
 
+- [从 OAuth 到 Passkey，登录和授权分别验证了谁？](/knowledge/engineering/oauth-pkce-webauthn-passkeys)
 - [ego(lite)：Agent 浏览器定位与 Codex、Chrome 的选型边界](/knowledge/ai-engineering/ego-lite-agent-browser)
 - [macOS 控制 Android 测试机：ADB、scrcpy 与 Mobile MCP 实践](/knowledge/ai-engineering/macos-android-testing-adb-scrcpy-mobile-mcp)
 - [Orca Agent 管理平台：社区场景与 Codex 用户的选型边界](/knowledge/ai-engineering/orca-agent-platform-use-cases)
@@ -38,4 +39,3 @@ features:
 - [Nest／Express 入站解压与 br 控制](/knowledge/engineering/nest-express-request-decompression)
 - [Node.js 运行时安全：Brotli、TLS 与证书信任边界](/knowledge/engineering/nodejs-runtime-security-brotli-tls)
 - [Codex 使用 Modern Web Guidance：Skills 与浏览器工具的分工](/knowledge/ai-engineering/codex-modern-web-guidance-and-devtools)
-- [面向 AI 的网页采集器：从本地服务到文件目录与只读 MCP](/knowledge/ai-engineering/read-only-web-capture-for-ai)

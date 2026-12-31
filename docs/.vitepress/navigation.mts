@@ -849,6 +849,12 @@ export const knowledgeTopics: KnowledgeTopic[] = [
             "link": "/knowledge/engineering/hmac-request-authentication"
           },
           {
+            "text": "OAuth、PKCE 与 Passkey",
+            "title": "从 OAuth 到 Passkey，登录和授权分别验证了谁？",
+            "description": "从一次只读查账出发，追踪回调与换码，解释客户端冒充、动态验证码和通行密钥各自的验证边界。",
+            "link": "/knowledge/engineering/oauth-pkce-webauthn-passkeys"
+          },
+          {
             "text": "AKSK、STS 与 CAM 角色",
             "title": "AKSK、STS 与 CAM 角色：三种临时凭证获取方式",
             "description": "区分云身份、角色授权与请求签名，理解 AKSK、OIDC、SAML 获取临时凭证的流程和边界。",
