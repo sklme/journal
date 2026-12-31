@@ -888,7 +888,7 @@ export const knowledgeTopics: KnowledgeTopic[] = [
           {
             "text": "Mermaid 图表示例集",
             "title": "Mermaid 图表示例集",
-            "description": "从时序图和流程图开始，按场景挑选可复制的 Markdown 示例，检查不同主题和屏幕下的图表效果",
+            "description": "按场景选择 26 种 Mermaid 图表，从 36 个示例复制 Markdown，用同一个账本案例比较 C4、需求图、泳道图和用例图",
             "link": "/knowledge/engineering/mermaid-examples"
           }
         ]

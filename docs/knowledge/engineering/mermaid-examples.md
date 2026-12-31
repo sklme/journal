@@ -5,24 +5,62 @@ tags:
   - Mermaid
   - VitePress
   - 文档工程
-description: 从时序图和流程图开始，按场景挑选可复制的 Markdown 示例，检查不同主题和屏幕下的图表效果
+description: 按场景选择 26 种 Mermaid 图表，从 36 个示例复制 Markdown，用同一个账本案例比较 C4、需求图、泳道图和用例图
 ---
 
 # Mermaid 图表示例集
 
-同一篇文章从草稿到上线，可以画出好几张完全不同的图。想看**谁先调用谁**，看时序图。想看**检查失败后往哪走**，看流程图。想看**草稿什么时候变成已发布**，看状态图。
+同一篇文章从草稿到上线，可以画出好几张完全不同的图。想看**谁先调用谁**，看[时序图](#sequence)。想看**检查失败后往哪走**，看[流程图](#flow)。想看**草稿什么时候变成已发布**，看[状态图](#_13-·-状态图)。
 
-每张图下方都能展开 **查看并复制 Markdown**。点击代码块右上角的复制按钮，粘贴到文章里就能用，首尾的代码围栏已包含在内。想先试一次，可以从 [授权时序](#sequence-auth) 或 [三路分支与配色](#flow-colors) 开始。
+这里有 **26 种图、36 个示例**。展开图下的 **查看并复制 Markdown**，点击代码块右上角的复制按钮，就能拿到含首尾围栏的完整写法。可以先试试 [授权时序](#sequence-auth)、[三路分支与配色](#flow-colors)，或对照[同一个账本的四种画法](#ledger)。调整主题后，用[回看清单](#checks)检查效果。
 
-| 想表达什么 | 从这里开始 |
+## 按场景选图 {#choose}
+
+**流程、角色与权限**
+
+| 想回答的问题 | 对应示例 |
 | --- | --- |
-| 请求、返回、异常、并发、授权 | [时序图](#sequence) |
-| 判断、循环、分组、连线、配色 | [流程图](#flow) |
-| 状态、类型、表关系、部署、报文 | [系统与数据](#model) |
-| 分支、任务依赖、时间线、看板 | [协作与计划](#planning) |
-| 知识层次、用户体验、需求取舍、排障、集合交集 | [整理思路](#thinking) |
-| 占比、趋势、流向、分层统计、多维比较 | [数据图](#charts) |
-| 改过样式后快速检查 | [回看清单](#checks) |
+| 登录后，谁先给谁发消息？ | [01–06 时序图](#sequence) |
+| 校验失败，重试还是结束？ | [07–12 流程图](#flow) |
+| 一篇文章在哪些状态下可以撤回？ | [13 状态图](#_13-·-状态图) |
+| 谁执行每一步，工作在哪里交接？ | [35 泳道图](#swimlane) |
+| 主人和访客各自能用哪些功能？ | [36 用例图](#usecase) |
+| 谁实现只读限制，如何验证？ | [34 需求图](#requirement) |
+
+**系统、代码与数据结构**
+
+| 想回答的问题 | 对应示例 |
+| --- | --- |
+| 谁使用系统，它依赖哪些外部服务？ | [33 C4 上下文图](#c4) |
+| 浏览器、接口服务和数据库怎样连接？ | [16 架构图](#_16-·-架构图) |
+| 哪些类实现同一个接口？ | [14 类图](#_14-·-类图) |
+| 一篇文章能有多少条修订记录？ | [15 实体关系图](#_15-·-实体关系图) |
+| 页面各区域如何排列，哪些要跨列？ | [17 块图](#_17-·-块图) |
+| 消息头里每个字段占哪几位？ | [18 报文位图](#_18-·-报文位图) |
+
+**协作、规划与分析**
+
+| 想回答的问题 | 对应示例 |
+| --- | --- |
+| 提交从哪里分叉，又在哪里合并？ | [19 Git 分支图](#_19-·-git-分支图) |
+| 初稿晚两天，会推迟哪些后续任务？ | [20 甘特图](#_20-·-甘特图) |
+| 每个版本先后上线了哪些功能？ | [21 时间线](#_21-·-时间线) |
+| 哪些任务正在校对，哪些已经完成？ | [22 看板](#_22-·-看板) |
+| 一个主题可以拆成哪些子问题？ | [23 思维导图](#_23-·-思维导图) |
+| 从搜索到阅读，用户在哪一步最费力？ | [24 用户旅程图](#_24-·-用户旅程) |
+| 按成本和收益比较，哪些改进值得先做？ | [25 象限图](#_25-·-象限图) |
+| 图表消失，可能从哪几类原因查起？ | [26 鱼骨图](#_26-·-鱼骨图) |
+| 哪些文章既有配图又有代码？ | [27 韦恩图](#_27-·-韦恩图) |
+
+**数量、趋势与分布**
+
+| 想回答的问题 | 对应示例 |
+| --- | --- |
+| 全部文章中，教程占多少？ | [28 饼图](#_28-·-饼图) |
+| 每天阅读量如何变化，哪几天达标？ | [29 柱状图与折线图](#_29-·-柱状图和折线图) |
+| 访问来自哪里，又有多少人继续阅读？ | [30 桑基图](#_30-·-桑基图) |
+| 各类文章占多少，每类中哪个主题最多？ | [31 矩形树图](#_31-·-矩形树图) |
+| 教程和手册在多个维度上各有什么侧重？ | [32 雷达图](#_32-·-雷达图) |
 
 ## 时序图 {#sequence}
 
@@ -559,6 +597,128 @@ radar-beta
     max 5
 ```
 
+## 同一个账本的四种画法 {#ledger}
+
+旅行结束后，账本主人邀请同行的朋友查看开支。朋友可以看账单，只有主人能改。假设朋友问：“我已经登录了，为什么还是改不了账单？”下面四张图分别解释身份、规则、执行过程和角色能做的事。
+
+### 33 · C4 架构图 · 系统上下文 {#c4}
+
+**谁负责确认身份，谁决定能不能改账？** 从中间的个人账本向两边看。左边是使用账本的人，右边是账本依赖的外部登录服务。登录服务确认来访者是谁，账本再根据这个人对当前账本的权限决定是否允许操作。
+
+```mermaid example
+---
+config:
+  c4:
+    diagramMarginX: 8
+    c4ShapeMargin: 36
+    c4ShapePadding: 10
+    width: 154
+    messageFontSize: 14
+---
+C4Context
+    Person(reader, "同行朋友", "接受了只读邀请")
+    System(ledger, "个人账本", "管理账单和权限")
+    System_Ext(identity, "统一登录服务", "确认访问者的身份")
+    Rel(reader, ledger, "查账")
+    Rel(ledger, identity, "登录")
+    UpdateRelStyle(reader, ledger, $textColor="currentColor", $lineColor="currentColor", $offsetX="-10", $offsetY="-22")
+    UpdateRelStyle(ledger, identity, $textColor="currentColor", $lineColor="currentColor", $offsetX="-10", $offsetY="-18")
+    UpdateElementStyle(reader, $fontColor="#0d497a", $bgColor="#ddecff", $borderColor="#5096ff")
+    UpdateElementStyle(ledger, $fontColor="#ffffff", $bgColor="#1466b3", $borderColor="#1466b3")
+    UpdateElementStyle(identity, $fontColor="#27513f", $bgColor="#e3f4e7", $borderColor="#4bab83")
+```
+
+给新同事介绍系统边界时，用 `C4Context`。先写 `Person`、`System` 和 `System_Ext`，再用 `Rel` 标明关系。换了文字后，调整 `UpdateRelStyle` 的偏移量可以让标签避开箭头。要继续讲账本内部的接口服务和数据库如何连接，可以接着画[第 16 图](#_16-·-架构图)。
+
+### 34 · 需求图 · 从只读规则到测试 {#requirement}
+
+**怎样证明朋友真的改不了账？** 隐藏编辑按钮后，朋友仍可能直接向服务端发送修改请求。验收时，用同一位朋友的账号读取一笔账单，再尝试修改它。预期读取成功、修改被拒绝，重新读取时金额保持不变。
+
+```mermaid example
+requirementDiagram
+    direction LR
+    requirement "只读权限" {
+        id: "R-01"
+        text: "朋友可以查账，不能修改账单"
+        risk: high
+        verifymethod: test
+    }
+    element "账本权限检查" {
+        type: "服务端模块"
+    }
+    element "只读账号读写测试" {
+        type: "接口测试"
+    }
+    "账本权限检查" - satisfies -> "只读权限"
+    "只读账号读写测试" - verifies -> "只读权限"
+    style "只读权限" fill:#e4f0ff,stroke:#5294e2,color:#184c88
+    style "账本权限检查" fill:#e3f4e7,stroke:#4bab83,color:#135d41
+    style "只读账号读写测试" fill:#fff0d9,stroke:#e6a33d,color:#864800
+```
+
+评审需求时，从右侧的 `R-01` 反向追踪两条线。`satisfies` 指出哪个模块负责实现这条规则，`verifies` 指出哪项测试负责验证它。图中记录的是验证计划，测试结果要看实际执行记录。复用时，给中文名称加双引号，声明、连线和样式里的名称保持一致。
+
+### 35 · 泳道图 · 从发出邀请到查账 {#swimlane}
+
+**朋友打开邀请时，谁来检查权限？** 每一列代表一方。沿着箭头从主人读到朋友，再回到账本这一列。主人发出邀请后可能撤销分享，所以账本在朋友访问时还要检查当前权限。
+
+```mermaid example
+---
+config:
+  themeCSS: '.edgeLabel text { paint-order: stroke; stroke: var(--vp-c-bg-soft, #f6f8fb) !important; stroke-width: 6px !important; stroke-linejoin: round; }'
+---
+swimlane-beta TB
+    subgraph owner [账本主人]
+        invite[选择只读分享]
+    end
+    subgraph app [个人账本]
+        save[保存权限并发出邀请]
+        check{允许查看吗？}
+        reject[拒绝访问]
+        show[返回账单]
+    end
+    subgraph visitor [同行朋友]
+        open[登录并打开账本]
+        view[查看旅行开支]
+    end
+    invite --> save
+    save --> open
+    open --> check
+    check -->|是| show
+    check -->|否| reject
+    show --> view
+    style view fill:#e3f4e7,stroke:#42aa78,color:#145a3b
+    style reject fill:#ffebe5,stroke:#dd816a,color:#983a28
+    style check fill:#fff0d9,stroke:#dfa64b,color:#864800
+```
+
+用 `subgraph` 给每一方分配泳道，再把操作放进负责方的泳道里。跨列的箭头就是交接点。只想检查“是”和“否”分别通往哪里，可以简化成[流程图](#flow)。要看登录过程中每次请求携带了什么，可以改画[时序图](#sequence-auth)。
+
+### 36 · UML 用例图 · 主人和朋友各能做什么 {#usecase}
+
+**有哪些功能需要区分角色？** 沿着两个小人的连线看，双方都能查看账单。只有主人连到“邀请朋友”和“修改账单”。这张图适合在设计功能入口、讨论角色分工时使用。
+
+```mermaid example
+usecase-beta
+    direction LR
+    actor Owner("账本主人")
+    actor Reader("同行朋友")
+    systemBoundary "个人账本"
+        Invite("邀请朋友")
+        Edit("修改账单")
+        Read("查看账单")
+    end
+    Owner --- Invite
+    Owner --- Edit
+    Owner --- Read
+    Reader --- Read
+    style Read fill:#e3f4e7,stroke:#42aa78,color:#145a3b
+```
+
+`actor` 声明角色，`systemBoundary` 框住系统提供的功能。连线表示角色参与某个用例，读图时不用按从上到下的顺序执行。
+
+**试着改一处需求。** 如果朋友可以添加自己的开支，但仍不能改别人的账单，可以在用例图里增加“添加开支”，再回到[需求图](#requirement)修改只读规则，补上“新增成功”和“修改他人账单被拒绝”两项测试。这样就能分清功能入口和数据权限。
+
 ## 回看清单 {#checks}
 
 调整主题时，先用这几张图检查最容易出现的问题，再对照旧文章里的图表。
@@ -570,6 +730,7 @@ radar-beta
 | [12 宽图](#flow-wide) | 手机能否看到最后一个节点，正文是否仍保持原宽度 |
 | [系统与数据](#model) | 表格分隔线、关系端点、类成员和箭头是否完整 |
 | [数据图](#charts) | 轴标签是否被裁掉，图例与颜色能否一一对应 |
+| [33–36 账本分享](#ledger) | 深色模式下关系标签是否清晰，泳道分支有没有压住文字，角色连线能否分辨 |
 
 本站在示例代码块开头写 `mermaid example`，从同一段内容生成图和可折叠的源码。文章正文只需要图时，写普通的 `mermaid` 即可。`example` 是本站的展示选项，复制出来的 Markdown 已经去掉它。
 
@@ -580,5 +741,9 @@ radar-beta
 - [Mermaid 12 官方语法索引](https://mermaid.js.org/v12/intro/syntax-reference.html)
 - [时序图的消息、分组与注释](https://mermaid.js.org/v12/syntax/sequenceDiagram.html)
 - [流程图的节点、边与样式](https://mermaid.js.org/v12/syntax/flowchart.html)
+- [C4 的系统边界与关系](https://mermaid.js.org/v12/syntax/c4.html)
+- [需求图的元素与验证关系](https://mermaid.js.org/v12/syntax/requirementDiagram.html)
+- [泳道图的职责划分](https://mermaid.js.org/v12/syntax/swimlanes.html)
+- [用例图的角色与系统边界](https://mermaid.js.org/v12/syntax/usecase.html)
 - [主题变量与配色](https://mermaid.js.org/v12/config/theming.html)
 - [授权示例的协议背景 · RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636#section-4)

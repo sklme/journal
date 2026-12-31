@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onMounted, onUnmounted, ref, watch } from 'vue'
+import { nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useData } from 'vitepress'
 import { renderMermaid } from './mermaid-renderer.js'
 
@@ -36,9 +36,20 @@ async function render(): Promise<void> {
   }
 }
 
+async function preserveLinkedHeading(_svg: string, previous: string): Promise<void> {
+  if (previous || !location.hash || !figure.value) return
+  const heading = document.querySelector('.vp-doc :is(h2, h3):target')
+  if (!heading) return
+  const top = heading.getBoundingClientRect().top
+  if (top < 0 || top >= window.innerHeight || figure.value.getBoundingClientRect().top >= top) return
+  await nextTick()
+  window.scrollBy(0, heading.getBoundingClientRect().top - top)
+}
+
 // Keep browser-only rendering out of the static build and hydrate the source first.
 onMounted(() => {
   watch([() => props.code, isDark], render, { immediate: true })
+  watch(svg, preserveLinkedHeading)
   watch(svg, measure, { flush: 'post' })
   observer = new ResizeObserver(measure)
   observer.observe(figure.value!)
